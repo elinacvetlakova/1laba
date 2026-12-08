@@ -1,0 +1,91 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.so.*
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# --- ВАШИ ИСПОЛНЯЕМЫЕ ФАЙЛЫ ---
+my_test
+my_test_seq
+ex1
+ex2
+ex3
+ex4
+ex5
+ex6
+step1
+step2
+step5
+step6
+
+# --- РЕЗУЛЬТАТЫ РАБОТЫ (КАРТИНКИ) ---
+*.jpg
+*.png
+*.bmp
+
+# Build directories
+build/
+Build/
+build-*/
+mini-rt-build/  <-- ВАЖНО: исключаем папку сборки, чтобы не тащить мусор на GitHub
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# vcpkg
+vcpkg_installed/
+
+# debug information files
+*.dwo
+
+# test output & cache
+Testing/
+.cache/
+
+# Настройки VS Code
+.vscode/
