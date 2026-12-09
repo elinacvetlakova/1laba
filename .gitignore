@@ -38,7 +38,7 @@
 *.out
 *.app
 
-# --- ВАШИ ИСПОЛНЯЕМЫЕ ФАЙЛЫ ---
+
 my_test
 my_test_seq
 ex1
@@ -52,16 +52,12 @@ step2
 step5
 step6
 
-# --- РЕЗУЛЬТАТЫ РАБОТЫ (КАРТИНКИ) ---
-*.jpg
-*.png
-*.bmp
 
 # Build directories
 build/
 Build/
 build-*/
-mini-rt-build/  <-- ВАЖНО: исключаем папку сборки, чтобы не тащить мусор на GitHub
+mini-rt-build/ 
 
 # CMake generated files
 CMakeFiles/
