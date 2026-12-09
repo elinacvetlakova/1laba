@@ -22,7 +22,7 @@
    cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 ../mini-rt/src
    make
    sudo make install
-```
+   ```
 
 2. Компиляция программы с OpenMP:
    ```bash
